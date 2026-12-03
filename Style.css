@@ -23,7 +23,7 @@ section{
 img.profile{
        width: 250px;
        height: 250px;
-       border-radius: 50%;
+       border-radius: 25px;
        border: 2px solid black;
        display: block;
        margin: auto;
